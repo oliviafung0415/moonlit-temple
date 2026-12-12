@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#321114" />
+  <meta name="description" content="月老紅線願所——整理心願、寫下界線，生成屬於你的祈願文。資料只留在你的瀏覽器。" />
+  <title>月老紅線願所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+HK:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="readability.css?v=temple-entrance" />
+  <link rel="preload" as="image" href="assets/temple-entrance.jpg" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" data-room="home" aria-label="返回月老紅線願所首頁">
+      <span class="brand-seal">緣</span>
+      <span><b>月老紅線願所</b><small>月下知心 · 紅線結願</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="開啟導覽" aria-expanded="false">遊廟圖</button>
+    <nav class="nav" aria-label="主要導覽">
+      <button data-room="wishlist">心願籤</button>
+      <button data-room="profile">稟報資料</button>
+      <button data-room="prayer">祈願文</button>
+      <button data-room="guide">參拜指南</button>
+      <button data-room="places" class="nav-primary">姻緣地圖</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="room hero active" aria-labelledby="hero-title">
+      <div class="lantern lantern-left" aria-hidden="true"><i></i></div>
+      <div class="lantern lantern-right" aria-hidden="true"><i></i></div>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">今夕月明 · 誠心自問</p>
+        <h1 id="hero-title"><span class="hero-title-line">先知我心，</span><br><em class="hero-title-line">再問良緣。</em></h1>
+        <p class="hero-lead">走進一座只屬於你的數碼月老廟。分清必要與偏好、寫下界線與期盼，最後帶走一篇真正說得出口的祈願文。</p>
+        <div class="hero-actions">
+          <button class="btn btn-red" data-enter-temple data-room="wishlist">入廟寫心願</button>
+          <button class="btn btn-ghost" data-room="prayer">查看祈願文</button>
+        </div>
+        <p class="privacy-pill">◉ 私密模式：內容只儲存在你的瀏覽器，不會上傳</p>
+      </div>
+      <div class="temple-card" aria-label="旅程地圖">
+        <div class="roof" aria-hidden="true"></div>
+        <p class="map-title">今夜遊廟圖</p>
+        <ol class="journey-map">
+          <li class="done"><button data-room="home"><b>山門</b><span>定心入廟</span></button></li>
+          <li><button data-room="wishlist"><b>八殿願單</b><span>挑選理想特質</span></button></li>
+          <li><button data-room="profile"><b>稟報案</b><span>填寫姓名與感情近況</span></button></li>
+          <li><button data-room="prayer"><b>月老祈願殿</b><span>生成完整祈願文</span></button></li>
+          <li><button data-room="guide"><b>參拜指南</b><span>帶祈願文到真實廟宇</span></button></li>
+          <li><button data-room="places"><b>姻緣地圖</b><span>尋找香港與台灣地點</span></button></li>
+        </ol>
+      </div>
+      <div class="scroll-cue">向下看廟中三件事 <span>↓</span></div>
+    </section>
+
+    <section class="home-details" aria-label="體驗介紹">
+      <div class="section-intro">
+        <span class="vertical-mark">願</span>
+        <div><p class="eyebrow dark">不是許願清單，是一次認真自問</p><h2>你想要的愛，<br>應該有清楚的輪廓。</h2></div>
+      </div>
+      <div class="feature-grid">
+        <article><span>壹</span><h3>自由探索心中所願</h3><p>從外貌、心性、生活到未來，自由點選真正吸引你的特質。所有項目皆可跳過，也可加入自己的想法。</p></article>
+        <article><span>貳</span><h3>有人陪你再問一步</h3><p>根據你的選擇提出溫柔追問。這是本地模擬引導，不會把答案傳給任何 AI。</p></article>
+        <article><span>叁</span><h3>把心意帶到現實</h3><p>把願單整理成可直接朗讀的祈願文，再查看參拜步驟、供品提示與香港／台灣姻緣地點。</p></article>
+      </div>
+    </section>
+
+    <section id="wishlist" class="room inner-room" aria-labelledby="wishlist-title">
+      <div class="room-head">
+        <button class="back-link" data-room="home">← 返回山門</button>
+        <p class="eyebrow dark">第一殿 · 心願籤</p>
+        <h2 id="wishlist-title">慢慢瀏覽，<br>選出心中所願。</h2>
+        <p>這不是測驗，也不需要全部填寫。看見想要的特質便點一下，之後仍可隨時修改。</p>
+      </div>
+      <div class="explore-progress" aria-label="遊殿進度"><div><span id="progress-fill"></span></div><p><b id="explored-count">0</b>／8 座殿堂已探索 · 可隨時往返</p></div>
+      <figure class="hall-visual-banner"><img src="assets/eight-halls.jpg" alt="月色下由紅線相連的八座中式殿堂"><figcaption><span>八殿遊廟圖</span><b>循著紅線，走進心中所願</b></figcaption></figure>
+      <div class="wish-layout">
+        <div>
+          <div id="hall-map" class="hall-map" aria-label="八殿遊廟圖"></div>
+          <div class="hall-mobile-nav" aria-label="手機遊殿導覽">
+            <button id="hall-prev" type="button" aria-label="前往上一座殿堂">← <span>上一殿</span></button>
+            <div><small id="hall-mobile-number">第 1／8 殿</small><b id="hall-mobile-name">外貌殿</b></div>
+            <button id="hall-next" type="button" aria-label="前往下一座殿堂"><span>下一殿</span> →</button>
+          </div>
+          <div class="catalog-tools"><label for="wish-search">搜尋本殿所有條件</label><input id="wish-search" type="search" placeholder="搜尋特質，例如：雙眼皮、願意溝通……"><button id="clear-search" class="text-button">清除</button></div>
+          <div id="wish-list" class="wish-list"></div>
+          <form id="custom-form" class="custom-form">
+            <label for="custom-wish">沒有適合的選項？寫下你自己的條件</label>
+            <div><input id="custom-wish" maxlength="80" placeholder="例如：吵架時願意先聽我說完" autocomplete="off"><button class="btn btn-ink" type="submit">加入願單</button></div>
+          </form>
+          <div class="hall-step-footer">
+            <button id="hall-prev-bottom" type="button">← 上一殿</button>
+            <div><small>完成這一殿後繼續</small><b id="hall-footer-current">外貌殿</b></div>
+            <button id="hall-next-bottom" class="next-hall-button" type="button">下一殿 →</button>
+          </div>
+        </div>
+        <aside class="guidance-card selected-card">
+          <span class="seal-small">願</span>
+          <p class="eyebrow dark">我的紅線願單</p>
+          <h3>已選 <b id="selected-count">0</b> 項特質</h3>
+          <p>只需選擇對你有意義的內容。願單會自動保存在這個瀏覽器。</p>
+          <div id="selected-preview" class="selected-preview"><p class="empty-selection">尚未選擇任何特質。</p></div>
+          <div class="selected-actions"><button id="clear-selections" class="text-button">清空願單</button><button id="expand-selections" class="text-button">查看全部</button></div>
+          <button class="btn btn-red full" data-room="profile">下一步：填寫稟報資料 →</button>
+        </aside>
+      </div>
+      <div class="mobile-wishlist-actions" role="region" aria-label="心願籤下一步">
+        <p id="mobile-selected-count" role="status">已選 0 項</p>
+        <button class="btn btn-gold" type="button" data-room="profile">下一步：稟報資料</button>
+      </div>
+    </section>
+
+    <section id="profile" class="room inner-room profile-room" aria-labelledby="profile-title">
+      <div class="room-head compact">
+        <button class="back-link light" data-room="wishlist">← 返回心願籤</button>
+        <p class="eyebrow">第二步 · 向月老稟報</p>
+        <h2 id="profile-title">先稟明自己，<br>再說心中所願。</h2>
+        <p>傳統參拜時，會先向月老說明自己的基本資料與感情近況。填妥後，網站會把內容連同願單一起整理成完整祈願文。</p>
+      </div>
+      <div class="profile-temple-frame">
+        <div class="profile-intro">
+          <span class="seal-small">稟</span>
+          <p class="eyebrow">月下稟報箋</p>
+          <h3>向月老稟報姓名、生日、地址與感情狀況</h3>
+          <p>地址可只填城市或地區，不必輸入門牌。你所填寫的內容只會儲存在此瀏覽器，不會上傳。</p>
+          <ol>
+            <li>說明自己是誰</li>
+            <li>交代目前感情狀況</li>
+            <li>寫下正在面對的問題或所求</li>
+          </ol>
+        </div>
+        <form id="profile-form" class="profile-form">
+          <label>姓名或希望月老稱呼你的名字
+            <input id="profile-name" maxlength="40" autocomplete="name">
+            <small>選填，僅儲存在此瀏覽器。</small>
+          </label>
+          <label>出生年月日
+            <input id="profile-birthday" type="date">
+            <small>選填，僅儲存在此瀏覽器。</small>
+          </label>
+          <label class="full-field">居住地址
+            <input id="profile-address" maxlength="100" autocomplete="address-level2">
+            <small>選填，僅儲存在此瀏覽器。填寫城市或地區即可。</small>
+          </label>
+          <label class="full-field">目前感情狀況
+            <select id="profile-status" required>
+              <option value="">請選擇</option>
+              <option>單身，正在尋找合適對象</option>
+              <option>已有交往對象，希望關係更穩定</option>
+              <option>曖昧或關係尚未明確</option>
+              <option>剛結束一段感情</option>
+              <option>正面對遠距離或其他關係考驗</option>
+              <option>其他感情狀況</option>
+            </select>
+          </label>
+          <label id="profile-status-other-field" class="full-field profile-status-other" hidden>請寫下你的感情狀況
+            <input id="profile-status-other" maxlength="120">
+          </label>
+          <label class="full-field">目前面對的感情問題，或希望月老指引的事情
+            <textarea id="profile-problem" maxlength="500" required></textarea>
+          </label>
+          <div class="profile-privacy full-field"><b>私密模式</b><span>上述資料只儲存在你的瀏覽器，隨時可以返回修改。</span></div>
+          <button class="btn btn-red full full-field" type="submit">完成稟報並生成祈願文 →</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="prayer" class="room inner-room prayer-room" aria-labelledby="prayer-title">
+      <div class="prayer-moon" aria-hidden="true"></div><div class="prayer-lantern left" aria-hidden="true">願</div><div class="prayer-lantern right" aria-hidden="true">緣</div>
+      <div class="room-head compact">
+        <button class="back-link" data-room="profile">← 返回稟報資料</button>
+        <p class="eyebrow">第三步 · 月老祈願殿</p>
+        <h2 id="prayer-title">把所想所求，<br>說成一段真心話。</h2>
+        <p>你的稟報資料及願單內所有已選條件，已整理成一篇能在月老廟直接朗讀的祈願文。</p>
+      </div>
+      <div class="prayer-main-actions">
+        <button id="open-prayer-reader" class="btn btn-gold" type="button">全螢幕朗讀</button>
+        <button id="print-prayer" class="btn btn-ghost" type="button">列印／儲存 PDF</button>
+        <p>只輸出祈願正文。在列印視窗選擇印表機或「儲存為 PDF」。</p>
+      </div>
+      <div class="prayer-quick-links" aria-label="參拜相關頁面"><span>入廟前想先了解？</span><button data-room="guide">閱讀參拜指南</button><button data-room="places">查看香港／台灣地點</button></div>
+      <div class="prayer-temple-roof" aria-hidden="true"><span>月下結良緣</span></div>
+      <div class="prayer-layout temple-frame">
+        <div class="prayer-controls">
+          <button class="text-button prayer-edit-profile" type="button" data-room="profile">修改稟報資料</button>
+          <div class="prayer-profile-summary"><span>稟報人</span><b id="prayer-profile-name">尚未填寫</b><small id="prayer-profile-status">請先完成上一頁資料</small></div>
+          <div class="prayer-summary"><span>願單內容</span><b><span id="prayer-selection-count">0</span> 項已選條件</b><small>會完整帶入祈願文，不會省略。</small></div>
+          <fieldset class="paper-theme-picker"><legend>選擇祈願紙樣式</legend><p>只會改變顏色與紋樣，不會刪減內容。</p><div><label><input type="radio" name="paper-theme" value="moon" checked><span class="theme-swatch swatch-moon"></span><b>月下山河箋</b><small>藍夜、山景與明月</small></label><label><input type="radio" name="paper-theme" value="temple"><span class="theme-swatch swatch-temple"></span><b>月老殿燈箋</b><small>殿內、桃花與燈籠</small></label><label><input type="radio" name="paper-theme" value="cinnabar"><span class="theme-swatch swatch-cinnabar"></span><b>朱砂紅箋</b><small>紅金廟箋</small></label><label><input type="radio" name="paper-theme" value="peach"><span class="theme-swatch swatch-peach"></span><b>桃花姻緣箋</b><small>胭脂花影</small></label></div></fieldset>
+          <p class="tiny-note">祈願文已自動生成。內容完全在瀏覽器內處理，不會上傳。</p>
+        </div>
+        <article class="prayer-paper theme-moon">
+          <span class="paper-cloud cloud-left" aria-hidden="true">☁</span><span class="paper-cloud cloud-right" aria-hidden="true">☁</span><span class="paper-seal" aria-hidden="true">緣</span>
+          <div class="paper-scene" aria-hidden="true"><span>燈火照良緣 · 月下訴真心</span></div>
+          <div class="paper-title"><span>祈願文</span><i>月老紅線願所</i></div>
+          <div id="prayer-output" class="prayer-output"></div>
+          <div class="paper-actions"><button id="copy-prayer" class="text-button">複製全文</button><button id="download-prayer-image" class="text-button">下載圖片</button></div>
+        </article>
+      </div>
+      <section class="prayer-next-panel"><h3>帶著祈願文，準備出發</h3><p>接下來，你可以先了解參拜方法，或挑選想去的地方。</p><div class="after-prayer-options"><button data-room="guide"><span class="option-symbol" aria-hidden="true">禮</span><span><b>參拜指南</b><small>供品怎麼準備？到廟裡怎麼說？</small><em>閱讀入廟步驟</em></span></button><button data-room="places"><span class="option-symbol" aria-hidden="true">行</span><span><b>尋找姻緣地點</b><small>瀏覽香港、台灣的廟宇與許願景點</small><em>選擇出發地點</em></span></button></div></section>
+    </section>
+
+    <section id="guide" class="room guide-room" aria-labelledby="guide-title">
+      <button class="back-link light" data-room="prayer">← 返回祈願文</button>
+      <div class="guide-hero">
+        <div><p class="eyebrow">入廟前 · 一頁看懂</p><h2 id="guide-title">第一次拜月老，<br>從這裡開始。</h2><p>每間廟宇的主神、參拜路線、香燭及求紅線方法都不同。到場後先看告示或詢問工作人員，再按該廟規矩進行。</p></div>
+        <aside><span>先記住</span><b>廟方指示優先</b><p>這份指南是通用準備清單，不取代任何廟宇的正式指引。</p></aside>
+      </div>
+
+      <div class="guide-content"><nav class="guide-shortcuts" aria-label="快速閱讀"><button data-guide-anchor="offerings-title">準備供品</button><button data-guide-anchor="steps-title">參拜步驟</button><button data-guide-anchor="customs-title">常見問題</button></nav>
+        <section class="offerings-section" aria-labelledby="offerings-title">
+          <div class="section-kicker"><span>供</span><div><small>可帶，也可以不帶</small><h3 id="offerings-title">供品可以帶甚麼？</h3></div></div>
+          <div class="offering-grid">
+            <article><i>花</i><h4>鮮花</h4><p>可選無刺、色彩明亮的花。部分場地未必接受鮮花，先查規定。</p></article>
+            <article><i>果</i><h4>水果</h4><p>圓形或當季水果常被視為圓滿、開花結果的心意。</p></article>
+            <article><i>甜</i><h4>甜品</h4><p>糖果、巧克力、麻糬、紅棗、桂圓等都是常見選擇，份量不必多。</p></article>
+          </div>
+          <p class="guide-note">有些廟宇不鼓勵焚香、金紙或自備供品；沒有供品也不代表不誠心。</p>
+        </section>
+
+        <section class="steps-section" aria-labelledby="steps-title">
+          <div class="section-kicker"><span>步</span><div><small>一般參拜流程</small><h3 id="steps-title">到廟裡，依序做這六件事</h3></div></div>
+          <ol class="guide-steps">
+            <li><span>01</span><div><h4>出發前查清楚</h4><p>確認開放時間、入口、參拜路線，以及是否可帶香燭、金紙、供品或求紅線。</p></div></li>
+            <li><span>02</span><div><h4>入廟先看現場指示</h4><p>有些地方要先拜天公、主神及眾神，再到月老殿；不要直接假設月老是第一站。</p></div></li>
+            <li><span>03</span><div><h4>先自我介紹</h4><p>合掌稟報姓名、出生年月日、現居地區、當日日期及感情狀況。地址說城市或地區已足夠。</p></div></li>
+            <li><span>04</span><div><h4>朗讀你的祈願文</h4><p>用自己的速度讀出所求條件、相處期待與不能接受的界線；具體但不必追求完美。</p></div></li>
+            <li><span>05</span><div><h4>求籤或紅線先詢問</h4><p>是否需要擲筊、擲幾次、怎樣過爐，每間廟都可能不同，照廟方指引即可。</p></div></li>
+            <li><span>06</span><div><h4>完成後致謝</h4><p>按規定插香、收供品或處理金紙。日後若願望實現，可依當初所許的方式回去答謝。</p></div></li>
+          </ol>
+          <button class="btn btn-red guide-prayer-button" data-room="prayer">返回查看我的祈願文</button>
+        </section>
+
+        <section class="customs-section" aria-labelledby="customs-title">
+          <div class="section-kicker"><span>俗</span><div><small>不是每間廟的硬性規定</small><h3 id="customs-title">常見問題與民間習俗</h3></div></div>
+          <div class="customs-grid">
+            <details open><summary>不要用嘴吹香或熱茶？</summary><p>民間有「把緣分吹散」的說法；實際上最重要是安全及遵守現場規則，香火應用手輕搧熄。</p></details>
+            <details><summary>雨傘一定不能帶？</summary><p>「傘」與「散」同音是民間忌諱，並非所有廟宇規定。下雨天以安全為先，可收好放入袋中。</p></details>
+            <details><summary>紅線可以拿很多條嗎？</summary><p>通常依單一廟宇的方式求取一條並好好保存；若已有紅線，先問廟方是否需要再求。</p></details>
+            <details><summary>找到伴侶後要做甚麼？</summary><p>若曾許下還願方式，可帶喜糖、喜餅或按廟方建議回去致謝；承諾應在自己能力範圍內。</p></details>
+          </div>
+        </section>
+
+        <section class="official-example"><div><small>到場先問這一句</small><h3>「請問月老的參拜順序是怎樣的？」</h3><p>各廟的主神、香火規定與求紅線方法不同。先看現場告示或詢問廟方；各地點的官方資料，已整理在姻緣地圖中。</p></div></section>
+        <div class="guide-next"><p>準備好出發了嗎？</p><button class="btn btn-gold" data-room="places">查看香港／台灣姻緣地點</button></div>
+      </div>
+    </section>
+
+    <section id="places" class="room places-room" aria-labelledby="places-title">
+      <button class="back-link light" data-room="guide">← 返回參拜指南</button>
+      <div class="places-hero"><p class="eyebrow">月下行旅 · 地點收藏</p><h2 id="places-title">找一個地方，<br>說出心中的願望。</h2><p>先分地區瀏覽，再按官方資料或地圖確認當日開放、交通與參拜安排。</p></div>
+      <div class="places-wrap">
+        <div class="region-switch" role="tablist" aria-label="地區選擇"><button class="active" data-place-region="hk" role="tab" aria-selected="true">香港</button><button data-place-region="tw" role="tab" aria-selected="false">台灣</button></div>
+
+        <div class="place-panel active" data-place-panel="hk">
+          <div class="place-intro"><span>香港地點</span><p>這裡同時收錄正式廟宇、民間信仰地點及許願景點；它們不一定都有「月老殿」，參拜方式也不相同。</p></div>
+          <div class="place-grid">
+            <article class="place-card featured"><span>九龍黃大仙 · 月老殿</span><h3>嗇色園黃大仙祠</h3><p>園內設有月老殿。到訪前可先查看官方開放時間及活動安排。</p><div><a href="https://www2.siksikyuen.org.hk/wongtaisintemple" target="_blank" rel="noopener">官方資料</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%97%87%E8%89%B2%E5%9C%92%E9%BB%83%E5%A4%A7%E4%BB%99%E7%A5%A0" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>港島灣仔 · 姻緣石</span><h3>寶雲道姻緣石</h3><p>位於灣仔寶雲道一帶的巨石，民間常到此祈求姻緣與家庭福氣；請穿合適鞋履。</p><div><a href="https://www.discoverhongkong.com/tc/place-to-go/travel.guide-wan-chai-gap-road.html" target="_blank" rel="noopener">旅遊資料</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%AF%B6%E9%9B%B2%E9%81%93%E5%A7%BB%E7%B7%A3%E7%9F%B3" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>新界大埔 · 許願景點</span><h3>林村許願樹</h3><p>以許願文化聞名，適合把感情願望寫成清楚而正面的心願；以現場最新許願方式為準。</p><div><a href="https://www.google.com/maps/search/?api=1&query=%E6%9E%97%E6%9D%91%E8%A8%B1%E9%A1%98%E6%A8%B9" target="_blank" rel="noopener">查看地圖</a></div></article>
+            <article class="place-card"><span>坪洲 · 廟宇</span><h3>坪洲仙姐廟／金花廟</h3><p>坪洲的地方信仰景點。出發前先查船期、開放情況，並在現場詢問合適的參拜方式。</p><div><a href="https://www.google.com/maps/search/?api=1&query=%E5%9D%AA%E6%B4%B2%E4%BB%99%E5%A7%90%E5%BB%9F" target="_blank" rel="noopener">仙姐廟地圖</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%9D%AA%E6%B4%B2%E9%87%91%E8%8A%B1%E5%BB%9F" target="_blank" rel="noopener">金花廟地圖</a></div></article>
+            <article class="place-card"><span>吉澳 · 民間許願景點</span><h3>吉澳姻緣樹</h3><p>吉澳的地方姻緣傳說景點。行程受船期及天氣影響，宜先規劃交通並尊重當地環境。</p><div><a href="https://www.google.com/maps/search/?api=1&query=%E5%90%89%E6%BE%B3%E5%A7%BB%E7%B7%A3%E6%A8%B9" target="_blank" rel="noopener">查看地圖</a></div></article>
+            <article class="place-card verify"><span>行前查證</span><h3>更多香港地點</h3><p>上環濟公廟、荃灣青龍頭金花廟及慈雲山姻緣石的名稱或位置資料較分散，建議先向場地或地區組織確認，再安排前往。</p><div><a href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E7%92%B0%E6%BF%9F%E5%85%AC%E5%BB%9F" target="_blank" rel="noopener">搜尋地圖</a></div></article>
+          </div>
+        </div>
+
+        <div class="place-panel" data-place-panel="tw" hidden>
+          <div class="place-intro"><span>台灣地點</span><p>台灣不少廟宇設有月老神君，但參拜順序、紅線和擲筊做法各有不同；先讀官方指引最安心。</p></div>
+          <div class="place-grid">
+            <article class="place-card featured"><span>台北萬華 · 廟宇</span><h3>艋舺龍山寺</h3><p>官方導覽有清楚的月老參拜與求紅線說明，適合第一次準備入廟的人先閱讀。</p><div><a href="https://lungshan.org.tw/Tour_Guide/search" target="_blank" rel="noopener">官方導覽</a><a href="https://www.google.com/maps/search/?api=1&query=%E8%89%8B%E8%88%BA%E9%BE%8D%E5%B1%B1%E5%AF%BA" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>台北大稻埕 · 廟宇</span><h3>台北霞海城隍廟</h3><p>以月下老人信仰聞名。廟宇空間精巧，到場後可先聽工作人員說明參拜順序。</p><div><a href="https://www.tpecitygod.org/" target="_blank" rel="noopener">官方網站</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>台中 · 廟宇</span><h3>台中樂成宮</h3><p>官方網站提供月老參拜、求姻緣與還願說明，可先看過再準備自己的祈願文。</p><div><a href="https://www.lecheng.org.tw/YueLao_Worship.aspx" target="_blank" rel="noopener">官方指引</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%A8%82%E6%88%90%E5%AE%AE" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>南投日月潭 · 廟宇</span><h3>龍鳳宮月老祠</h3><p>日月潭的重要月老信仰地點，可把參拜和湖畔行程一起規劃。</p><div><a href="https://www.sunmoonlake.gov.tw/zh-tw/Attractions/Attractions?a=20&id=66" target="_blank" rel="noopener">官方旅遊資料</a><a href="https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%88%E6%BD%AD%E9%BE%8D%E9%B3%B3%E5%AE%AE" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card"><span>台南 · 古蹟廟宇</span><h3>大天后宮</h3><p>位於台南中西區的古蹟廟宇。先查官方旅遊資訊，再依現場指示參拜各殿。</p><div><a href="https://www.twtainan.net/zh-tw/attractions/detail/675" target="_blank" rel="noopener">官方旅遊資料</a><a href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%A4%A7%E5%A4%A9%E5%90%8E%E5%AE%AE" target="_blank" rel="noopener">地圖</a></div></article>
+            <article class="place-card more-places"><span>繼續探索 · 按城市搜尋</span><h3>更多台灣地點</h3><p>想在其他城市參拜？選擇地區，在地圖中查看月老廟位置，再確認廟方的最新資訊。</p><div><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8C%97%20%E6%9C%88%E8%80%81%E5%BB%9F" target="_blank" rel="noopener">搜尋台北</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E4%B8%AD%20%E6%9C%88%E8%80%81%E5%BB%9F" target="_blank" rel="noopener">搜尋台中</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8D%97%20%E6%9C%88%E8%80%81%E5%BB%9F" target="_blank" rel="noopener">搜尋台南</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%AB%98%E9%9B%84%20%E6%9C%88%E8%80%81%E5%BB%9F" target="_blank" rel="noopener">搜尋高雄</a></div></article>
+          </div>
+        </div>
+        <div class="places-caution"><b>出發前再確認一次</b><p>開放時間、香火政策、求紅線和擲筊規則可能因節慶、維修或廟方安排而改變。本站不會替任何地點保證靈驗程度。</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>月老紅線願所 · 初稿體驗</span><span>你的心事，只留在你的裝置。</span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="choice-editor" aria-labelledby="choice-editor-title">
+    <form id="choice-editor-form">
+      <h2 id="choice-editor-title">編輯條件</h2>
+      <label for="choice-editor-text">修改文字或補充你想要的特質</label>
+      <textarea id="choice-editor-text" maxlength="80" required></textarea>
+      <div><button id="choice-editor-cancel" type="button">取消</button><button type="submit">儲存</button></div>
+    </form>
+  </dialog>
+  <div id="temple-entry" class="temple-entry" hidden aria-hidden="true">
+    <div class="gate-stage" aria-hidden="true">
+      <div class="gate-facade"></div>
+      <div class="gate-door gate-left"></div>
+      <div class="gate-door gate-right"></div>
+    </div>
+    <button id="skip-entry" type="button">略過轉場</button>
+  </div>
+  <dialog id="prayer-reader" aria-label="祈願文朗讀模式">
+    <div class="prayer-reader-bar">
+      <strong>祈願文</strong>
+      <form method="dialog"><button class="btn btn-ink">關閉</button></form>
+    </div>
+    <div id="prayer-reader-text"></div>
+  </dialog>
+  <div id="prayer-print-text" aria-hidden="true"></div>
+  <script src="app.js?v=temple-entrance"></script>
+</body>
+</html>

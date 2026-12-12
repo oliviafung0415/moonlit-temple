@@ -1,0 +1,120 @@
+/* Reading pages retain the temple palette with clearer type and spacing. */
+:root{--reading-font:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif}
+.hero-title-line{white-space:nowrap}
+.guide-hero,.places-hero{min-height:380px;padding:155px max(24px,calc((100vw - 1040px)/2)) 60px;gap:36px}
+.guide-hero{grid-template-columns:minmax(0,1fr) 270px}
+.guide-hero h2,.places-hero h2{font-size:clamp(32px,4vw,54px);line-height:1.4}
+.guide-hero>div>p:last-child,.places-hero>p:last-child{font-family:var(--reading-font);font-size:17px;line-height:1.85;color:#f1e4d0;max-width:38em}
+.guide-hero aside{padding:24px}.guide-hero aside p{font:16px/1.8 var(--reading-font);color:#f1e4d0}.guide-hero aside span{font-size:14px}
+.guide-content{padding:48px 24px 70px;background:#f3ead8}
+.guide-content>section{max-width:960px;margin-bottom:56px}
+.section-kicker{gap:16px;margin-bottom:24px}.section-kicker h3{font-size:clamp(25px,3vw,34px);line-height:1.5}.section-kicker small{font:14px/1.6 var(--reading-font);letter-spacing:.04em;color:#81352e}.section-kicker>span{flex:0 0 44px;height:44px;width:44px}
+.guide-shortcuts{max-width:960px;margin:0 auto 40px;display:flex;flex-wrap:wrap;gap:10px}
+.guide-shortcuts button{padding:12px 20px;min-height:48px;background:#fffaf0;color:#652b28;border:1px solid #af8d60;border-radius:24px;font:600 16px var(--reading-font);cursor:pointer}
+.guide-content h3[id]{scroll-margin-top:105px}
+.offering-grid{gap:16px}.offering-grid article{padding:24px;min-height:0;background:#fffaf0;border:1px solid #cfbb98;border-radius:12px}.offering-grid i{width:40px;height:40px}.offering-grid h4{margin:16px 0 8px;font-size:23px}.offering-grid p,.guide-note,.guide-steps p,.customs-grid p,.official-example p{font:17px/1.85 var(--reading-font);color:#45382f;margin-top:0}
+.guide-note{padding:18px 20px;border-radius:0 10px 10px 0;background:#e8d8ba}
+.guide-steps{display:grid;grid-template-columns:1fr;border:0;gap:12px;counter-reset:guide-step}
+.guide-steps li,.guide-steps li:nth-child(odd),.guide-steps li:nth-last-child(-n+2){border:1px solid #ceb997;border-left:4px solid #8b292c;border-radius:10px;padding:24px;grid-template-columns:42px minmax(0,1fr);gap:18px;background:#fffaf0}
+.guide-steps li>span{font-size:17px}.guide-steps h4{font-size:21px;margin-bottom:8px}.guide-steps p{max-width:42em}
+.customs-grid{grid-template-columns:1fr;gap:12px}.customs-grid details{border-radius:10px;background:#fffaf0;border:1px solid #bfa580;color:#382820}.customs-grid summary{font:600 18px/1.6 var(--reading-font);padding:20px 52px 20px 24px}.customs-grid summary:after{color:#8a292c}.customs-grid p{padding:0 24px 22px;color:#45382f}
+.official-example{padding:26px;background:#e8d8ba;border:0;border-radius:12px}.official-example h3{font-size:24px;line-height:1.5}.official-example small{font-size:14px}.official-example p{max-width:44em}
+.guide-next{max-width:960px;justify-content:space-between;border-radius:12px;padding:26px;gap:20px}.guide-next .btn{font-size:17px;min-height:52px}.guide-next p{font-size:23px}
+.prayer-quick-links{max-width:1050px;margin:0 auto 38px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;color:#f6ead5;font:16px var(--reading-font);position:relative;z-index:2}
+.prayer-quick-links button{background:#fff3d8;color:#5e2226;border:1px solid #bc9560;border-radius:8px;padding:13px 18px;font:600 16px var(--reading-font);cursor:pointer}
+.prayer-next-panel{max-width:1050px;margin:40px auto 0;padding:32px;background:#f5e8ce;color:#34261f;border:1px solid #b99462;border-radius:14px;position:relative;z-index:2}.prayer-next-panel h3{font-size:30px;margin:0 0 10px}.prayer-next-panel>p{font:17px/1.8 var(--reading-font);margin:0 0 24px}
+.after-prayer-options{display:grid;grid-template-columns:1fr 1fr;gap:16px}.after-prayer-options button{display:flex;align-items:flex-start;gap:18px;padding:26px;text-align:left;background:#571c23;color:#fff5e1;border:1px solid #b79361;border-radius:10px;cursor:pointer}.after-prayer-options button:nth-child(2){background:#17263f}.option-symbol{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;border:1px solid #d5b57b;font-size:23px;color:#f5d595}.after-prayer-options b{display:block;font-size:24px;margin-bottom:8px}.after-prayer-options small{display:block;font:16px/1.7 var(--reading-font);color:#f3e5d2}.after-prayer-options em{display:inline-block;margin-top:16px;font:600 16px var(--reading-font);text-decoration:underline;text-underline-offset:5px;color:#ffe1a5}
+.places-wrap{padding:40px 24px 70px;background:#eee2cb;color:#34261f}.region-switch{max-width:1040px;background:#fffaf0;border:1px solid #b39369;border-radius:10px;overflow:hidden;margin-bottom:24px}.region-switch button{font:600 18px var(--reading-font);background:#fffaf0;color:#59432e;min-height:58px}.region-switch button.active{background:#6e242c;color:#fff;box-shadow:inset 0 -4px #d7b16c}
+.place-intro{max-width:1040px;margin-bottom:24px;background:none;border:0;padding:8px 0;gap:24px}.place-intro span{color:#64282b;font-size:25px;letter-spacing:0;min-width:110px}.place-intro p{font:17px/1.8 var(--reading-font);color:#45382f;max-width:44em}
+.place-grid{max-width:1040px;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.place-card,.place-card.featured{min-height:0;padding:28px;border-radius:12px;background:#fffaf0;box-shadow:0 8px 24px #4830200c;border:1px solid #c4ab87;border-top:4px solid #80313a}.place-card>span{font:600 14px/1.6 var(--reading-font);color:#843733;letter-spacing:0}.place-card h3{font-size:27px;line-height:1.45;margin:12px 0}.place-card p{font:17px/1.85 var(--reading-font);color:#45382f;margin:0 0 24px}.place-card>div:last-child{gap:10px}.place-card a{font:600 16px var(--reading-font);min-height:48px;padding:12px 17px;border-radius:8px}.place-card.more-places{background:#e9ddc5;border-top-color:#796142}.places-caution{max-width:1040px;background:#e3d3b7;border:0;border-radius:10px;color:#45382f}.places-caution b{color:#64282b;font-size:17px}.places-caution p{font:16px/1.8 var(--reading-font);color:#45382f}
+#custom-form label{font-size:16px;line-height:1.6}.category-intro p{font-size:14px;line-height:1.7}
+/* Door leaves share the same artwork as the stationary temple facade. */
+.temple-entry[hidden] { display: none !important; }
+.temple-entry {
+  position: fixed; inset: 0; z-index: 100; overflow: hidden; isolation: isolate;
+  --gate-art: url('assets/temple-entrance.jpg');
+}
+.temple-entry::before {
+  content: ''; position: absolute; inset: 0; background: #170c15;
+  transition: opacity .8s ease .18s;
+}
+.gate-stage {
+  position: absolute; top: 50%; left: 50%; width: max(100vw, 152dvh);
+  aspect-ratio: 1672 / 941; transform: translate(-50%, -50%);
+  perspective: 1100px;
+}
+.gate-facade {
+  position: absolute; inset: 0; background: var(--gate-art) center / 100% 100%;
+  clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0,
+    23.2% 14.4%, 76.8% 14.4%, 76.8% 83.2%, 23.2% 83.2%, 23.2% 14.4%, 0 0);
+}
+.gate-door {
+  position: absolute; top: 14.4%; width: 26.8%; height: 68.8%;
+  background-image: var(--gate-art); background-size: 373.1343% 145.3488%;
+  background-repeat: no-repeat;
+  backface-visibility: hidden;
+  transition: transform 1.08s cubic-bezier(.42,.05,.26,1);
+}
+.gate-left { left: 23.2%; background-position: 31.694% 46.154%; transform-origin: left center; }
+.gate-right { right: 23.2%; background-position: 68.306% 46.154%; transform-origin: right center; }
+.temple-entry button {
+  position: absolute; bottom: max(6%, calc(1rem + env(safe-area-inset-bottom)));
+  left: 50%; transform: translateX(-50%); padding: 12px 24px;
+  background: #291420ed; color: #fff0d5; border: 1px solid #c8a86c;
+  font-size: 16px; cursor: pointer;
+}
+.temple-entry.opening::before { opacity: 0; }
+.temple-entry.opening .gate-left { transform: rotateY(-109deg); }
+.temple-entry.opening .gate-right { transform: rotateY(109deg); }
+.temple-entry.revealed { opacity: 0; transition: opacity .32s ease; }
+.entering-temple { overflow: hidden; }
+
+@media (orientation: portrait) {
+  .gate-stage { width: 124vw; }
+  .gate-facade { mask-image: linear-gradient(transparent, #000 9%, #000 91%, transparent); }
+}
+
+
+@media(max-width:900px){.guide-hero{grid-template-columns:1fr}.guide-hero,.places-hero{padding:125px 24px 40px}.guide-hero aside{max-width:none}.guide-hero h2,.places-hero h2{font-size:36px}.guide-content,.places-wrap{padding:28px 18px 48px}.place-grid{grid-template-columns:1fr}.place-intro{gap:8px}.region-switch{position:static}.after-prayer-options{grid-template-columns:1fr}.guide-next{align-items:stretch;flex-direction:column}.guide-next p{margin:0}.prayer-next-panel{padding:24px}.hero h1{font-size:clamp(30px,10.2vw,64px);line-height:1.45;letter-spacing:.025em}.hero-copy{min-width:0}.hero h1 br{display:block}}
+@media(max-width:600px){.guide-hero h2,.places-hero h2{font-size:30px}.guide-hero{gap:24px}.offering-grid{grid-template-columns:1fr}.offering-grid article{display:grid;grid-template-columns:40px 1fr;column-gap:16px;padding:20px}.offering-grid i{grid-row:1/3}.offering-grid h4{margin:0 0 6px}.offering-grid p{grid-column:2;margin:0}.guide-steps li,.guide-steps li:nth-child(odd),.guide-steps li:nth-last-child(-n+2){padding:20px 16px;grid-template-columns:28px minmax(0,1fr);gap:12px}.section-kicker h3{font-size:24px}.section-kicker{gap:12px}.section-kicker>span{flex-basis:36px;width:36px;height:40px}.guide-shortcuts{gap:8px;margin-bottom:28px}.guide-shortcuts button{flex:1;padding:10px 8px;font-size:15px}.guide-content>section{margin-bottom:36px}.place-card,.place-card.featured{padding:22px}.place-card h3{font-size:25px}.places-caution{grid-template-columns:1fr;gap:8px;padding:22px}.prayer-quick-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}.prayer-quick-links>span{grid-column:1/-1;text-align:center}.prayer-quick-links button{font-size:15px;padding:12px 8px}.prayer-next-panel h3{font-size:25px}.after-prayer-options button{padding:20px;gap:14px}.after-prayer-options b{font-size:22px}}
+@media print{.prayer-next-panel,.prayer-quick-links,.temple-entry{display:none!important}}
+@media(prefers-reduced-motion:reduce){.gate-door{transition:none}}
+
+.wish-group .wish-group-prompt { margin: .25rem 0 .75rem; color: #5c443b; font-size: .9375rem; line-height: 1.55; }
+
+.prayer-main-actions { display: flex; flex-wrap: wrap; gap: .65rem; max-width: 1150px; margin: 0 auto 1rem; }
+.prayer-main-actions p { width: 100%; margin: 0; color: #f6e8d3; font-size: .9375rem; }
+#prayer-reader { position: fixed; inset: 0; margin: 0; padding: 0; border: 0; width: 100%; height: 100%; max-width: none; max-height: none; background: #fffaf1; color: #2b211d; }
+#prayer-reader[open] { display: flex; flex-direction: column; }
+.prayer-reader-bar { display: flex; align-items: center; justify-content: space-between; flex: none; gap: 1rem; padding: .75rem max(1rem, env(safe-area-inset-right)) .75rem max(1rem, env(safe-area-inset-left)); border-bottom: 1px solid #ddceba; }
+#prayer-reader-text { flex: 1; min-height: 0; overflow: auto; width: min(100%, 44rem); margin: 0 auto; padding: 1.25rem 1.25rem 3rem; font-size: clamp(1.25rem, 4vw, 1.65rem); line-height: 1.85; }
+#prayer-reader-text, #prayer-print-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+#prayer-print-text { display: none; }
+
+@media print {
+  @page { margin: 18mm; }
+  html, body { background: white !important; color: black !important; margin: 0 !important; padding: 0 !important; }
+  body > :not(#prayer-print-text) { display: none !important; }
+  #prayer-print-text { display: block !important; color: black; font: 12pt/1.7 serif; widows: 2; orphans: 2; }
+}
+
+.mobile-wishlist-actions { display: none; }
+
+@media screen and (max-width: 720px) {
+  #wishlist { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+  .mobile-wishlist-actions {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 14;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    padding: .625rem max(.75rem, env(safe-area-inset-right)) calc(.625rem + env(safe-area-inset-bottom)) max(.75rem, env(safe-area-inset-left));
+    background: #321114;
+    color: #fff3e3;
+    border-top: 1px solid #b89757;
+  }
+  .mobile-wishlist-actions p { margin: 0; font-size: .9375rem; }
+  .mobile-wishlist-actions .btn { min-height: 44px; padding: .6rem .75rem; }
+}
